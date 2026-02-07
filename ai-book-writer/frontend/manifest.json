@@ -1,0 +1,15 @@
+{
+  "name": "AI Book Writer",
+  "short_name": "BookWriter",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f1115",
+  "theme_color": "#0f1115",
+  "icons": [
+    {
+      "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABeElEQVRYR+2WzU3DQBCHv7pRkBcgDmwAm4AJmACZgA7GgYgScABcgEtQAwlMAJkAVoVfJ1pL4m5tJf7JfZfe3LSpT9d2t6c8mTKY1p5ySxP4VQqFQPgmmnY3uWq1WnVxWgQLie2YV1gH18vDaTqgYW9wQ/Kn58i1VgL3V3r4KVCp+QseClC7C2h7a3gY9KfL5v6LqAZ9m7AEp1a8NGiMDCd4k3IdDLbVQz4BSfWg6QFkmR5rRZ1x5R8v4u0BzH6aYh+6jQx2TqJ8V2AfJb2HjCkq0q+eQ14bJfH1pSdzKQTi6grr9A+2u4PsA96bQ+Gsgk44hWz3U5rVYFr8lupxgpNHFpk3YQF9Cq2W9wXrFYm1kF7fiVgC4rQfO2nGsRrF4vE1hBq5X5t5yKQXrJ1w2G2S+G1et7eKjP83E3aKpS2iY8h5D+1S4oA6er3V6hVg6U4SkQ9gVq3gDWdZk2B9S3N5dS8G4n8gCD4QhHE9u9fQt4pmGdwM7OlM3n7w7Wf4s9z9A7EJYByM9y9MAAAAASUVORK5CYII=",
+      "sizes": "32x32",
+      "type": "image/png"
+    }
+  ]
+}

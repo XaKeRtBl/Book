@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Book Writer</title>
+    <link rel="manifest" href="./manifest.json" />
+    <link rel="stylesheet" href="./style.css" />
+    <meta name="theme-color" content="#0f1115" />
+  </head>
+  <body>
+    <div class="app">
+      <aside class="sidebar">
+        <div class="brand">
+          <span class="logo">✍️</span>
+          <div>
+            <h1>AI Book Writer</h1>
+            <p>Professional writing studio</p>
+          </div>
+        </div>
+
+        <section class="panel">
+          <header>
+            <h2>Books</h2>
+            <button id="add-book" class="primary">Add</button>
+          </header>
+          <ul id="books-list" class="list"></ul>
+          <button id="delete-book" class="danger">Delete book</button>
+        </section>
+
+        <section class="panel">
+          <header>
+            <h2>Chapters</h2>
+            <button id="add-chapter" class="primary">Add</button>
+          </header>
+          <ul id="chapters-list" class="list"></ul>
+          <button id="delete-chapter" class="danger">Delete chapter</button>
+        </section>
+
+        <section class="panel stats">
+          <h2>Stats</h2>
+          <div class="stat-row">
+            <span>Chapter words</span>
+            <span id="chapter-words">0</span>
+          </div>
+          <div class="stat-row">
+            <span>Total words</span>
+            <span id="total-words">0</span>
+          </div>
+        </section>
+
+        <section class="panel ai-tools">
+          <h2>AI Tools</h2>
+          <label class="field">
+            <span>Backend URL</span>
+            <input id="api-base" type="url" placeholder="https://your-backend.onrender.com" />
+          </label>
+          <label class="field">
+            <span>Prompt</span>
+            <textarea id="ai-prompt" rows="3" placeholder="Describe the scene, tone, or goals..."></textarea>
+          </label>
+          <div class="button-grid">
+            <button data-action="generate" class="primary">Generate</button>
+            <button data-action="continue">Continue</button>
+            <button data-action="rewrite">Rewrite</button>
+            <button data-action="expand">Expand</button>
+          </div>
+          <p id="ai-status" class="status"></p>
+        </section>
+
+        <section class="panel export">
+          <h2>Export</h2>
+          <div class="button-grid">
+            <button id="export-txt">Export TXT</button>
+            <button id="export-docx">Export DOCX</button>
+          </div>
+        </section>
+      </aside>
+
+      <main class="editor">
+        <div class="editor-header">
+          <input id="chapter-title" type="text" placeholder="Chapter title" />
+          <div class="autosave">
+            <span class="dot" id="autosave-dot"></span>
+            <span id="autosave-text">Saved</span>
+          </div>
+        </div>
+        <textarea id="chapter-content" placeholder="Start writing..."></textarea>
+      </main>
+    </div>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
